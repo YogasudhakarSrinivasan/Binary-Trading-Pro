@@ -1,0 +1,10 @@
+{
+  "name": "Binary Trading Pro",
+  "short_name": "Trading Pro",
+  "description": "80 Day Compound Trading Tracker with multiple trade entries, risk management and profit tracking.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000"
+}
